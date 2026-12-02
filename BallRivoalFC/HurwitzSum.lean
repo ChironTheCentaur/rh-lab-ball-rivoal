@@ -1,4 +1,8 @@
-import BallRivoalFC.SprangL15
+module
+
+public import BallRivoalFC.SprangL15
+
+
 
 /-!
 # Rung R5b: the Hurwitz sum `∑_{j=1}^{u} ζ(i, j/u) = u^i ζ(i)`
@@ -14,6 +18,8 @@ Sprang, arXiv:1802.09410v1, §3 p. 9: `∑_{j=1}^{D−1} ζ(i, j/D) = (D^i − 1
 * `sum_hurwitzR_sprang`: the form R8 consumes. With `D = 2^{m+1}` and `d = 2^{m−β}` (`β ≤ m`), the arguments
   `d j / D` and the weight `((2^i)^{β+1} − 1)` are exactly `Endgame.form`'s.
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 

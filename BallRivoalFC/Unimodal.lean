@@ -1,4 +1,8 @@
-import BallRivoalFC.Sandwich
+module
+
+public import BallRivoalFC.Sandwich
+
+
 
 /-!
 # Rung R7b: `R_n^{(D)}` is unimodal on `[n, ∞)`
@@ -25,6 +29,8 @@ The single-sign-change step for `Q` replaces PLAN_R7's pairing / Descartes sketc
 * `sprangPeak`, `sprangPeak_spec`: a chosen peak with the properties above; `tendsto_sprangRn_ratio_of_peak_small`: the
   ratio limit from `R(sprangPeak) / r_n^{(D,D)} → 0` alone.
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 

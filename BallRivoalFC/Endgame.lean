@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # Ball–Rivoal endgame (rung R1): Sprang's linear forms imply FC's `infinite_irrational_at_odd`
@@ -17,6 +21,8 @@ kill `ζ(3), …, ζ(2m+1)`, and the limit `Q(2) ≠ 0` gives non-vanishing.
 
 `SprangForms m` itself is proved in `Assembly.lean` (rung R8, `sprangForms`).
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 

@@ -1,4 +1,8 @@
-import BallRivoalFC.SprangR
+module
+
+public import BallRivoalFC.SprangR
+
+
 
 /-!
 # Rung R4a: Sprang Lemma 1.4, corrected range
@@ -19,6 +23,8 @@ Proof, one prime `p` at a time, in the `p`-adic norm `|·|` with `N = |d_n|`. Pu
   as minus the other rows, each term of which has `|·| ≤ N^{−s}` by the same bound.
 * `isZ_of_padicNorm_le_one`: a rational with `|q|_p ≤ 1` at every prime is an integer.
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 

@@ -1,0 +1,95 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: 'Ball–Rivoal Theorem: Infinitely Many Odd Values of the Riemann Zeta Function Are Irrational'
+  description: Complete unconditional Lean 4 / Mathlib formalization of the Rivoal (2000) / Ball–Rivoal
+    (2001) theorem that infinitely many odd zeta values ζ(2n + 1) are irrational (RiemannZetaValues.infinite_irrational_at_odd
+    in google-deepmind/formal-conjectures). The proof constructs explicit well-poised hypergeometric /
+    rational linear forms in 1 and odd zeta values via Sprang's simplified proof, bounds their denominator
+    growth d_n = lcm(1, ..., n) via the Prime Number Theorem (from LeanClassics / Zeta23), establishes
+    unimodal peak-width asymptotics for the linear forms, and applies Nesterenko's / linear-independence
+    irrationality endgame.
+  authors:
+  - Skyler Niedzielski
+  license: Apache-2.0
+  responsible_maintainers:
+  - Skyler Niedzielski
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11J72
+  - 11M06
+sources:
+- title: La fonction zêta de Riemann prend une infinité de valeurs irrationnelles aux entiers impairs
+  authors:
+  - Tanguy Rivoal
+  type: paper
+  location: C. R. Acad. Sci. Paris Sér. I Math. 331(4) (2000), 267-270
+  relationship: formalizes
+  author_endorsement: not-contacted
+  note: Proves that infinitely many values ζ(2n + 1) are irrational.
+- title: Irrationalité d'une infinité de valeurs de la fonction zêta aux entiers impairs
+  authors:
+  - Keith Ball
+  - Tanguy Rivoal
+  type: paper
+  location: Invent. Math. 146 (2001), 193-207
+  relationship: formalizes
+  author_endorsement: not-contacted
+  note: Establishes the quantitative lower bound on the dimension of Q-spans of odd zeta values.
+- title: Zeta23 and PrimeNumberTheoremAnd analytic number theory modules
+  authors:
+  - Alex Kontorovich
+  - Terence Tao
+  - Anthropic PBC
+  type: repository
+  location: Adapted Zeta23/ and FromPNTPlus/ modules included in this repository
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Provides the Prime Number Theorem used to control lcm(1, ..., n) denominator growth d_n = e^{(1+o(1))n}.
+completeness:
+  scope: partial
+  note: Proves RiemannZetaValues.infinite_irrational_at_odd unconditionally. Apéry's theorem for ζ(3),
+    Zudilin's theorem for {5,7,9,11}, and open irrationality conjectures are not claimed in this entry.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - Claude Opus
+    - Gemini
+    framework: Antigravity agentic Lean 4 workflow
+    tool_setup: Human-directed AI proof-engineering workflow using Lean 4.35.0, Mathlib, verbatim statement-matching
+      audits against google-deepmind/formal-conjectures, and local axiom audits.
+    cost:
+      wall_time: not tracked
+      spend_usd: subscription-based
+      hardware: local machine
+    prompting_notes: Formalized Sprang's streamlined proof of Ball–Rivoal (partial fraction decomposition,
+      Hurwitz series, unimodal coefficient peak-width and upper/lower sandwich bounds, d_n growth via
+      PNT).
+  spend_usd: subscription-based
+  notes: Directed and maintained by Skyler Niedzielski using AI coding agents for proof search and Lean
+    formalization, with automated statement-fidelity and axiom checks.
+fidelity:
+  divergences: None relative to FormalConjectures/Wikipedia/RiemannZetaValues.lean; theorem statement
+    matches verbatim.
+review:
+  status: self-assessed
+  reviewers:
+  - Skyler Niedzielski
+  notes: 'All target theorems were checked verbatim against google-deepmind/formal-conjectures, compiled
+    cleanly under Lean 4.35.0, and audited with #print axioms.'
+alignment:
+  namespace: RiemannZetaValues
+  statements:
+  - source: Rivoal (2000) / Ball–Rivoal (2001), infinitely many irrational odd zeta values
+    lean: RiemannZetaValues.infinite_irrational_at_odd
+    module: BallRivoalFC.Assembly
+    status: proved
+    note: Verbatim match to FormalConjectures.
+acknowledgements: Built on Lean 4, Mathlib, problem statements from google-deepmind/formal-conjectures,
+  and adapted PNT infrastructure from PrimeNumberTheoremAnd and Zeta23 (Anthropic PBC).

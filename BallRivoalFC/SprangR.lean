@@ -1,4 +1,8 @@
-import BallRivoalFC.PartialFrac
+module
+
+public import BallRivoalFC.PartialFrac
+
+
 
 /-!
 # Rung R3: Sprang's `R_n^{(D)}`, integrality and symmetry (Sprang Lemmas 1.2–1.3)
@@ -25,6 +29,8 @@ Not here: **Lemma 1.4** (deferred to R4). As printed (all `k, l ≤ n`) it is fa
 some `k = 0, l = n` (there `t₀ = n + j/D` is not a zero of `R`), and only there; the range Lemma 1.5 uses, `l ≤ k`,
 passes (`controls/sprangR_examples.py`).
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 

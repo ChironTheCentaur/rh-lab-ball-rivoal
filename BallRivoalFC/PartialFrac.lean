@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # Rung R2: partial fractions with `lcm` denominators (Sprang Lemma 1.1 = Zudilin 2018 Lemma 1)
@@ -24,6 +28,8 @@ Main results:
 The proof avoids derivatives: dividing an integral expansion by `t + l` raises the level by one, by the identity
 `1/((t+k)^{i+1}(t+l)) = (1/δ)(1/(t+k)^{i+1} − 1/((t+k)^i (t+l)))`, `δ = l − k`, and `δ ∣ d_n`.
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 

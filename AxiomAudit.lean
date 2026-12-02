@@ -1,4 +1,9 @@
-import BallRivoal
+module
+
+public import BallRivoal
+
+
+@[expose] public section
 
 #print axioms BallRivoalFC.zetaR
 #print axioms BallRivoalFC.oddIdx

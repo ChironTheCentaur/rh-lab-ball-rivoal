@@ -1,5 +1,9 @@
-import BallRivoalFC.SprangL15
-import BallRivoalFC.DnGrowth
+module
+
+public import BallRivoalFC.SprangL15
+public import BallRivoalFC.DnGrowth
+
+
 
 /-!
 # Rung R6: the upper bound `d_n^s · r_n^{(D,j)} → 0` for `s` large (Sprang §3; crude form of Lemma 2.1's limit)
@@ -26,6 +30,8 @@ The rate: with `k = s − (3D+1)`, the `s`-dependent factor is `(n!/∏_{j=0}^{n
 `d_n^s ≤ 3^{ns}` this leaves `3^{k+1} · (3^{3D+1} D^{6(D−1)} 27^D · (3/4)^k)ⁿ`, and the bracket is `< 1` for large `s`
 because `D^{6(D−1)} 27^D 3^{3D+1}` does not depend on `s`.
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 

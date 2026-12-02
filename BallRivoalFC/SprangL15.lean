@@ -1,5 +1,9 @@
-import BallRivoalFC.SprangL14
-import BallRivoalFC.Endgame
+module
+
+public import BallRivoalFC.SprangL14
+public import BallRivoalFC.Endgame
+
+
 
 /-!
 # Rung R4b: Sprang Lemma 1.5, the series `r_n^{(D,j)}` as a linear form in Hurwitz zeta values
@@ -22,6 +26,8 @@ Sprang takes the limit `z ↗ 1` of a Lerch-type series (Abel summation); here i
 a tail of the Hurwitz series. Sprang's printed statement asks for `nD` even only; his symmetry sign
 `(−1)^{i−1}(−1)^{nD}` needs `s` odd as well (R3 erratum), which his Lemma 2.1 assumes.
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 

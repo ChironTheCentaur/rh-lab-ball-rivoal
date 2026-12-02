@@ -1,7 +1,11 @@
-import BallRivoalFC.Endgame
-import BallRivoalFC.SprangL15
-import BallRivoalFC.HurwitzSum
-import BallRivoalFC.PeakWidth
+module
+
+public import BallRivoalFC.Endgame
+public import BallRivoalFC.SprangL15
+public import BallRivoalFC.HurwitzSum
+public import BallRivoalFC.PeakWidth
+
+
 
 /-!
 # Ball–Rivoal rung R8: `SprangForms m` for every `m`, hence FC's `infinite_irrational_at_odd`
@@ -14,6 +18,8 @@ Sprang, arXiv:1802.09410v1, §3 (Theorem 3.1). Fix `m`, `D = 2^{m+1}`, and an od
 * `form_β(n) = ∑_l r_n^{(D, d l)}` by Lemma 15 (R4) and the Hurwitz sum (R4);
 * `q · form → 0` by R6, `form / r_n^{(D,D)} → u − 1` by R7.
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 

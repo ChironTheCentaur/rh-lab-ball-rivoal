@@ -1,4 +1,8 @@
-import BallRivoalFC.UpperBound
+module
+
+public import BallRivoalFC.UpperBound
+
+
 
 /-!
 # Rung R7a: the unimodal sandwich `|r_n^{(D,j)} − r_n^{(D,D)}| ≤ max R` (first third of Sprang Lemma 2.1's ratio)
@@ -18,6 +22,8 @@ those stated (in particular, unimodality of `R_n^{(D)}` on `[n, ∞)` is an expl
 * Sprang's range is `1 ≤ j ≤ D`; the statements allow `j ≤ D`, and `j = 0` duplicates `j = D` (the extra term is
   `R(1) = 0`). The comparison index is fixed to `j̃ = D`, which is what R8 uses.
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 

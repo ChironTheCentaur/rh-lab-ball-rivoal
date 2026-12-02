@@ -1,4 +1,8 @@
-import BallRivoalFC.Unimodal
+module
+
+public import BallRivoalFC.Unimodal
+
+
 
 /-!
 # Rung R7c: the peak of `R_n^{(D)}` is `o(r_n^{(D,D)})`
@@ -17,6 +21,8 @@ hypotheses. The argument is PLAN_R7 §R7c with one simplification: no upper boun
 * **`tendsto_sprangPeak_div` (R7c goal)** and **`tendsto_sprangRn_ratio`**: `r_n^{(D,j)} / r_n^{(D,D)} → 1` for
   every `j ≤ D`, `1 ≤ D`, `3D+1 ≤ s`, with no hypothesis left.
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 

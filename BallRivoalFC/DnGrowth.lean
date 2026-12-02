@@ -1,6 +1,10 @@
-import BallRivoalFC.PartialFrac
-import LeanClassics.PNT
-import Mathlib.NumberTheory.Chebyshev
+module
+
+public import BallRivoalFC.PartialFrac
+public import LeanClassics.PNT
+public import Mathlib.NumberTheory.Chebyshev
+
+
 
 /-!
 # Rung R5a: growth of `d_n = lcm(1, …, n)`
@@ -18,6 +22,8 @@ Sprang, arXiv:1802.09410v1, §3 p. 10: "The prime number theorem guarantees `lim
 
 No hypotheses beyond `ψ ~ x`, which `LeanClassics.PNT` proves (sorry-free, standard axioms; see `AxiomAudit.lean`).
 -/
+
+@[expose] public section
 
 namespace BallRivoalFC
 
